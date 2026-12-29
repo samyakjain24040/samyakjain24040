@@ -10,18 +10,18 @@
 
   <br/><br/>
 
-  <!-- Primary Action & Status Badges -->
+  <!-- Primary Action & Status Badges (Balanced Single Row) -->
   <a href="mailto:Samyakjain240400@gmail.com">
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/samyakjain2404">
     <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <a href="#-featured-projects--case-studies">
-    <img src="https://img.shields.io/badge/Case_Studies-0F172A?style=for-the-badge&logo=bookstack&logoColor=00D4AA" alt="Case Studies" />
+  <a href="#projects">
+    <img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge&logo=bookstack&logoColor=00D4AA" alt="Projects" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open_to_Finance_%26_Analytics_Roles-00D4AA?style=for-the-badge&logo=target&logoColor=0D1117" alt="Open to Roles" />
-  <img src="https://komarev.com/ghpvc/?username=samyakjain24040&label=Profile%20Views&color=0F2942&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open_to-Finance_%26_Analytics-00D4AA?style=for-the-badge&logo=target&logoColor=0D1117" alt="Open to Roles" />
+  <img src="https://komarev.com/ghpvc/?username=samyakjain24040&label=Views&color=0F2942&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
@@ -98,45 +98,44 @@ class SamyakJain:
 
 ---
 
-## ◈ Featured Projects & Case Studies
-
-> Replace the `#` links below with your live repository URLs as you publish or pin flagship work.
+<a id="projects"></a>
+## ◈ Featured Projects & Repositories
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📊 Automated DCF & 3-Statement Valuation Engine</h4>
-      <p>Dynamic intrinsic valuation pipeline linking historical financial statements to forward cash-flow projections, WACC estimation, and automated sensitivity tables.</p>
+      <h4>🌍 ReliefPulse — Live Disaster Early-Warning Dashboard</h4>
+      <p>Zero-cost, MIT-licensed real-time disaster monitoring dashboard and border-neutral map featuring live USGS earthquake feeds, NASA EONET hazard tracking, weather data, and 35+ country emergency helplines.</p>
       <p>
-        <code>Python</code> <code>Pandas</code> <code>Excel</code> <code>Financial Modeling</code>
+        <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>Live APIs</code>
       </p>
-      <a href="#"><code>→ View Repository</code></a>
+      <a href="https://github.com/samyakjain24040/ReliefPulse"><code>→ View Repository</code></a>
     </td>
     <td width="50%" valign="top">
-      <h4>⚖️ Portfolio Optimization & Risk Analytics Suite</h4>
-      <p>Quantitative allocation toolkit computing efficient frontiers, Sharpe ratios, Value at Risk (VaR), and derivatives hedging scenarios across multi-asset portfolios.</p>
+      <h4>📇 Contact Book App — Desktop Database Application</h4>
+      <p>Structured contact management desktop application pairing a Python Kivy interface with persistent relational storage and CRUD query operations in MySQL.</p>
       <p>
-        <code>Python</code> <code>NumPy</code> <code>scikit-learn</code> <code>Derivatives</code>
+        <code>Python</code> <code>Kivy</code> <code>MySQL</code> <code>SQL</code>
       </p>
-      <a href="#"><code>→ View Repository</code></a>
+      <a href="https://github.com/samyakjain24040/Contact_Book_App"><code>→ View Repository</code></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 Market Forecasting & Financial ML Pipeline</h4>
-      <p>End-to-end machine learning workflow benchmarking deep learning and statistical models for financial trend identification, volatility tracking, and macroeconomic forecasting.</p>
+      <h4>🎙️ Text-to-Speech Utility</h4>
+      <p>Lightweight Python speech synthesis utility converting text inputs into spoken audio for fast accessibility and automated vocalization workflows.</p>
       <p>
-        <code>PyTorch</code> <code>TensorFlow</code> <code>R</code> <code>SQL</code>
+        <code>Python</code> <code>Automation</code> <code>TTS</code>
       </p>
-      <a href="#"><code>→ View Repository</code></a>
+      <a href="https://github.com/samyakjain24040/Text_to_speak"><code>→ View Repository</code></a>
     </td>
     <td width="50%" valign="top">
-      <h4>📡 Corporate Finance & Growth BI Command Center</h4>
-      <p>Interactive executive dashboard unifying revenue unit economics, marketing attribution, and operational KPIs to guide strategic capital decisions.</p>
+      <h4>📊 Quantitative Finance & Valuation Lab <i>(In Progress)</i></h4>
+      <p>Upcoming open-source models covering automated DCF valuation, 3-Statement linkages, portfolio risk-return optimization, and sensitivity analysis in Python & Excel.</p>
       <p>
-        <code>Power BI</code> <code>Tableau</code> <code>SQL</code> <code>Google Analytics</code>
+        <code>Python</code> <code>Pandas</code> <code>Excel</code> <code>Financial Modeling</code>
       </p>
-      <a href="#"><code>→ View Repository</code></a>
+      <a href="https://github.com/samyakjain24040?tab=repositories"><code>→ Explore All Repositories</code></a>
     </td>
   </tr>
 </table>
@@ -151,9 +150,9 @@ class SamyakJain:
 ![SQL](https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8)
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFDD54)
 ![R](https://img.shields.io/badge/R-0F172A?style=for-the-badge&logo=r&logoColor=276DC3)
-![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge&logo=Tableau&logoColor=E97627)
-![Power BI](https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=Power-BI&logoColor=F2C811)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-0F172A?style=for-the-badge&logo=microsoft-excel&logoColor=217346)
+![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge&logo=chartdotjs&logoColor=E97627)
+![Power BI](https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=plotly&logoColor=F2C811)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-0F172A?style=for-the-badge&logo=googlesheets&logoColor=217346)
 
 #### `02 // Machine Learning & Quantitative Data Science`
 ![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=PyTorch&logoColor=EE4C2C)
@@ -166,7 +165,7 @@ class SamyakJain:
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
 ![Rust](https://img.shields.io/badge/Rust-0F172A?style=for-the-badge&logo=rust&logoColor=DEA584)
 ![Go](https://img.shields.io/badge/Go-0F172A?style=for-the-badge&logo=go&logoColor=00ADD8)
-![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=coffeescript&logoColor=ED8B00)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6)
@@ -208,12 +207,15 @@ class SamyakJain:
 ## ◈ GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=samyakjain24040&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=00D4AA&text_color=C9D1D9&border_color=1E293B&border_radius=10" alt="Samyak GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samyakjain24040&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E293B&border_radius=10" alt="Top Languages" />
+  <!-- Live Shields.io Metrics (High Uptime) -->
+  <img src="https://img.shields.io/github/followers/samyakjain24040?label=Followers&style=for-the-badge&labelColor=0F172A&color=38BDF8&logo=github&logoColor=FFFFFF" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/samyakjain24040?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&labelColor=0F172A&color=00D4AA&logo=github&logoColor=FFFFFF" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/Focus-Finance%20%2B%20Data%20Science-0F2942?style=for-the-badge&labelColor=0F172A" alt="Focus" />
+  
   <br/><br/>
+
+  <!-- Verified Working Streak Card -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=samyakjain24040&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=00D4AA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&border_radius=10" alt="GitHub Streak Stats" />
-  <br/><br/>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/api?username=samyakjain24040&bg_color=0D1117&color=38BDF8&line=00D4AA&point=FFFFFF&area=true&area_color=0F2942&border_color=1E293B&custom_title=Contribution%20Telemetry" alt="GitHub Activity Graph" />
 </div>
 
 ---
