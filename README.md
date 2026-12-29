@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:112240,100:1D4ED8&height=190&section=header&text=Samyak%20Jain&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Financial%20Data%20Analyst%20%C2%B7%20Finance%20%26%20Technology&descAlignY=64&descSize=16" width="100%" alt="Samyak Jain" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:112240,100:1D4ED8&height=190&section=header&text=Samyak%20Jain&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Financial%20Data%20Analyst%20%7C%20Finance%20and%20Technology&descAlignY=64&descSize=16" width="100%" alt="Samyak Jain" />
 
   <p>
     <a href="mailto:Samyakjain240400@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
